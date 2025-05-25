@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenshinImpact_Damage_Console", "GenshinImpact_Damage_Console\GenshinImpact_Damage_Console.csproj", "{592737F8-09B4-40A4-A127-EF439B16A81A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{592737F8-09B4-40A4-A127-EF439B16A81A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{592737F8-09B4-40A4-A127-EF439B16A81A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{592737F8-09B4-40A4-A127-EF439B16A81A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{592737F8-09B4-40A4-A127-EF439B16A81A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7348F445-5DE3-4ADF-88E8-A13F2FF7442F}
+	EndGlobalSection
+EndGlobal
